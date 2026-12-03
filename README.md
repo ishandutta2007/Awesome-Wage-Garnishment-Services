@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Wage-Garnishment-Services/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Wage-Garnishment-Services?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Wage-Garnishment-Services/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Wage-Garnishment-Services?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -80,19 +80,19 @@ Wage garnishment software sits at the intersection of the global payroll softwar
 
 ## 💻 Open-Source GitHub Projects
 
-- **[Odoo Payroll](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Payroll](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Open-source ERP with a payroll module (LGPL-3.0) supporting salary rules, deductions, and tax withholding. Hibou (an Odoo partner) has demonstrated pre-written payroll salary rules covering "Garnishments or One-off withholdings," but this is a **custom rule pattern**, not a maintained garnishment feature. Requires significant configuration and ongoing maintenance for compliance.
 
-- **[Frappe HR (ERPNext)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (ERPNext)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Comprehensive open-source HRMS (GPL-3.0) with payroll processing that supports salary structures, deductions, and tax calculations. Garnishments would be configured as **additional salary deductions** within the payroll framework—there is no dedicated garnishment workflow, agency response automation, or jurisdiction-specific withholding logic built in. Suitable as a payroll foundation for organizations with simple, single-jurisdiction garnishment needs that can be managed manually.
 
-- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Open-source HRMS and payroll software (LGPL-3.0) built with Django/Python. Includes a payroll module with allowances and custom deduction rules where wage garnishments can be modeled as recurring or one-off salary deductions, though it lacks automated agency correspondence or jurisdiction-specific garnishment compliance engines.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Widely deployed open-source HR management system (GPL-2.0) offering employee management, leave, and salary/deduction tracking. Payroll garnishments must be handled via custom deduction fields or third-party payroll integrations rather than a native garnishment compliance module.
 
-- **[Apache Fineract CN Payroll](https://github.com/apache/fineract-cn-payroll)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract-cn-payroll?style=social&color=white)](https://github.com/apache/fineract-cn-payroll/stargazers)  
+- **[Apache Fineract CN Payroll](https://github.com/apache/fineract-cn-payroll)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/fineract-cn-payroll?style=social&color=white)](https://github.com/apache/fineract-cn-payroll/stargazers)  
   Apache Fineract's payroll deductions management microservice includes infrastructure for deduction processing, but is not a standalone garnishment product. The repository shows limited recent activity and is not recommended as a primary solution.
 
 - **[Erpclaw People](https://cn.clawhub-mirror.com/mailnike/erpclaw-people)**  
