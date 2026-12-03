@@ -1,6 +1,17 @@
-# Awesome-Wage-Garnishment-Services
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Wage Garnishment Services Banner" width="100%" />
+</p>
 
-## Top Wage Garnishment Services Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Wage-Garnishment-Services/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Wage-Garnishment-Services?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# ⚖️ Awesome-Wage-Garnishment-Services
+
+## 🏛️ Top Wage Garnishment Services Ecosystem
 
 
 
@@ -28,107 +39,64 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
 
-- [How to Contribute](#how-to-contribute)
+- [💻 Open-Source GitHub Projects](#-open-source-github-projects)
 
-- [Disclaimer](#disclaimer)
+- [🤝 How to Contribute](#-how-to-contribute)
 
+- [⚠️ Disclaimer](#️-disclaimer)
 
+- [⭐ Star History](#-star-history)
 
-## SaaS/Hosted Platforms
-
-
-
-- **[Paylocity Garnishment Managed Services](https://www.paylocity.com/products/hr/payroll/)**  
-
-  Dedicated team of experts handles every step of the garnishment process on the employer's behalf, including agency responses and payment remittance, to prevent costly mistakes from mishandled orders .
+- [💖 Support](#-support)
 
 
 
-- **[Greenshades](https://www.greenshades.com/)**  
+## 📊 Sector Overview & Market Dynamics
 
-  Payroll and HR platform with automated garnishment management alongside tax withholding; a June 2025 update added a "State Tax Levy" garnishment type supporting percent-of-gross calculations with exemption amounts, replacing prior workarounds . Compliance features cover federal, state, and local garnishment requirements .
+Wage garnishment software sits at the intersection of the global payroll software market and the broader debt collection software market (estimated at **$5.3B–$5.8B** globally and projected to reach **$7.5B–$13B** over the next decade). The sector is **fragmented to moderately concentrated**: hundreds of niche regional compliance vendors and third-party administrators (TPAs) handle jurisdiction-specific state/local rules, while major enterprise payroll conglomerates (such as ADP, Workday, Paychex, and UKG) hold significant concentration in large-scale corporate deployments.
 
+## ☁️ SaaS/Hosted Platforms
 
-
-- **[Symmetry Software](https://www.symmetry.com/)**  
-
-  Payroll tax engine used by platforms serving 64M+ employees across 7,000+ jurisdictions; Fall 2026 release added a **garnishment calculations module** directly within the Symmetry Tax Engine, allowing platforms to calculate compliant garnishment withholdings alongside paycheck taxes without building and maintaining rules internally .
-
-
-
-- **[ADP SmartCompliance for Wage Garnishments](https://www.adp.com/what-we-offer/products/adp-smartcompliance/wage-garnishment.aspx)**  
-
-  Enterprise garnishment administration platform that integrates with existing payroll systems. Features include jurisdiction-specific response templates, continuous reporting with task tracking and order status review, AI/ML for lien processing, and dedicated service representatives averaging 5+ years of garnishment experience . February 2026 release added enhanced Order Status visibility and self-service Flash Signature management .
-
-
-
-- **[Paycom](https://www.paycom.com/)**  
-
-  HCM platform with garnishment administration included in its payroll module; handles deduction calculations, agency correspondence, and payment disbursement as part of the broader payroll workflow.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[ADP SmartCompliance for Wage Garnishments](https://www.adp.com/what-we-offer/products/adp-smartcompliance/wage-garnishment.aspx)** | Enterprise garnishment administration platform with jurisdiction-specific response templates, AI/ML lien processing, order status review, and dedicated specialists. | Custom enterprise quote (typically bundled with payroll; est. ~$20–$35+ PEPM) | No free tier or self-serve free trial; interactive online demo & guided sales walkthrough only | ~$21.95B (FY2026 revenue) |
+| **[Workday](https://www.workday.com/)** | Enterprise HCM with payroll garnishment functionality; deduction setup, calculation, and agency communication handled within Workday Payroll. | ~$14–$28 PEPM (Core HCM negotiated benchmark; $34–$100+ PEPM full suite) | No free tier for Core HCM/Payroll; 30-day limited free trial available for Adaptive Planning only | ~$9.55B (FY2026 revenue) |
+| **[Paychex](https://www.paychex.com/)** | Payroll and HR services with garnishment processing support, including withholding calculations and agency communication. | $39–$59/mo base + $3–$12 PEPM (Paychex Flex Essentials/Select) | No free tier or self-serve free trial; guided demo & occasional promotional fee waivers only | ~$6.51B (FY2026 revenue) |
+| **[UKG](https://www.ukg.com/)** | Workforce management and HCM suite with garnishment processing capabilities tied to payroll (UKG Pro / Ready). | ~$21–$33 PEPM (UKG Ready) / ~$27–$41+ PEPM (UKG Pro) | No free tier or self-serve free trial; scheduled sales demo only | ~$4.7B–$5.0B (est. annual revenue) |
+| **[Paycom](https://www.paycom.com/)** | HCM platform with garnishment administration included in its payroll module, handling deduction calculations and payment disbursement. | ~$12–$18 PEPM (Payroll-only) / ~$25–$36 PEPM (Full HCM) + 15–35% setup fee | No free tier or self-serve free trial; guided sales demo only | ~$2.05B (FY2025 revenue) |
+| **[Dayforce (Ceridian)](https://www.dayforce.com/)** | HCM platform with garnishment management integrated into continuous payroll, supporting deduction calculations and compliance tracking. | ~$22–$31 PEPM (~$17,000–$290,000+/yr typical enterprise contract) | No free tier or self-serve free trial; live product demo only | ~$1.89B (TTM revenue) |
+| **[Paylocity Garnishment Managed Services](https://www.paylocity.com/products/hr/payroll/)** | Dedicated team of experts handles every step of the garnishment process on the employer's behalf, including agency responses and payment remittance. | ~$22–$32 PEPM (est. average modular payroll/HCM bundle) | No free tier or self-serve free trial; custom product demo only | ~$1.77B (FY2026 revenue) |
+| **[Gusto](https://gusto.com/)** | Small business payroll platform with basic garnishment support; employees set up deductions and Gusto handles calculations and payments. | $49/mo base + $6/person/mo (Simple plan); $80/mo + $12/person/mo (Plus) | No free tier or open-ended free trial; promotional base-fee discounts for initial months | ~$1.0B+ (TTM revenue; $9.3B valuation) |
+| **[Greenshades](https://www.greenshades.com/)** | Payroll and HR platform with automated garnishment management alongside tax withholding, supporting State Tax Levy and multi-state compliance. | $7 PEPM (Core) / $9 PEPM (Plus) / $13 PEPM (Complete) + state tax packages | No free tier or self-serve free trial; tailored product demo only | Private (undisclosed; established mid-market) |
+| **[Symmetry Software](https://www.symmetry.com/)** | Payroll tax and garnishment calculation engine (API/SDK) used by platforms serving 64M+ employees across 7,000+ jurisdictions. | Custom B2B API/paycheck-volume licensing (enterprise quote) | No free tier or self-serve free trial; developer/sales-assisted demo only | Private (undisclosed; powers 64M+ employees) |
 
 
 
-- **[Paychex](https://www.paychex.com/)**  
+## 💻 Open-Source GitHub Projects
 
-  Payroll and HR services with garnishment processing support, including withholding calculations and agency communication, typically bundled with payroll service tiers.
+- **[Odoo Payroll](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  Open-source ERP with a payroll module (LGPL-3.0) supporting salary rules, deductions, and tax withholding. Hibou (an Odoo partner) has demonstrated pre-written payroll salary rules covering "Garnishments or One-off withholdings," but this is a **custom rule pattern**, not a maintained garnishment feature. Requires significant configuration and ongoing maintenance for compliance.
 
+- **[Frappe HR (ERPNext)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  Comprehensive open-source HRMS (GPL-3.0) with payroll processing that supports salary structures, deductions, and tax calculations. Garnishments would be configured as **additional salary deductions** within the payroll framework—there is no dedicated garnishment workflow, agency response automation, or jurisdiction-specific withholding logic built in. Suitable as a payroll foundation for organizations with simple, single-jurisdiction garnishment needs that can be managed manually.
 
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+  Open-source HRMS and payroll software (LGPL-3.0) built with Django/Python. Includes a payroll module with allowances and custom deduction rules where wage garnishments can be modeled as recurring or one-off salary deductions, though it lacks automated agency correspondence or jurisdiction-specific garnishment compliance engines.
 
-- **[Gusto](https://gusto.com/)**  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  Widely deployed open-source HR management system (GPL-2.0) offering employee management, leave, and salary/deduction tracking. Payroll garnishments must be handled via custom deduction fields or third-party payroll integrations rather than a native garnishment compliance module.
 
-  Small business payroll platform with basic garnishment support; employees can set up deductions, and Gusto handles calculations and payments, though complex multi-jurisdiction cases may require additional support.
-
-
-
-- **[Dayforce (Ceridian)](https://www.dayforce.com/)**  
-
-  HCM platform with garnishment management integrated into payroll; supports deduction calculations, agency responses, and compliance tracking within the unified Dayforce system.
-
-
-
-- **[UKG](https://www.ukg.com/)**  
-
-  Workforce management and HCM suite with garnishment processing capabilities tied to payroll; suited for organizations already using UKG Pro or Workforce Management.
-
-
-
-- **[Workday](https://www.workday.com/)**  
-
-  Enterprise HCM with payroll garnishment functionality; deduction setup, calculation, and agency communication are handled within Workday Payroll, typically paired with third-party disbursement services for complex cases.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Frappe HR (ERPNext)](https://github.com/frappe/hrms)**  
-
-  Comprehensive open-source HRMS (GPL-3.0) with payroll processing that supports salary structures, deductions, and tax calculations. Garnishments would be configured as **additional salary deductions** within the payroll framework—there is no dedicated garnishment workflow, agency response automation, or jurisdiction-specific withholding logic built in . Suitable as a payroll foundation for organizations with simple, single-jurisdiction garnishment needs that can be managed manually.
-
-
-
-- **[Odoo Payroll](https://github.com/odoo/odoo)**  
-
-  Open-source ERP with a payroll module (LGPL-3.0) supporting salary rules, deductions, and tax withholding. Hibou (an Odoo partner) has demonstrated pre-written payroll salary rules covering "Garnishments or One-off withholdings," but this is a **custom rule pattern**, not a maintained garnishment feature . Requires significant configuration and ongoing maintenance for compliance.
-
-
+- **[Apache Fineract CN Payroll](https://github.com/apache/fineract-cn-payroll)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract-cn-payroll?style=social&color=white)](https://github.com/apache/fineract-cn-payroll/stargazers)  
+  Apache Fineract's payroll deductions management microservice includes infrastructure for deduction processing, but is not a standalone garnishment product. The repository shows limited recent activity and is not recommended as a primary solution.
 
 - **[Erpclaw People](https://cn.clawhub-mirror.com/mailnike/erpclaw-people)**  
-
-  AI-native ERP HR/payroll module with explicit garnishment actions: `add-garnishment`, `update-garnishment`, `list-garnishments`, and `get-garnishment` support garnishment types, amounts/percentages, order numbers, creditor names, and date ranges . Local SQLite storage with immutable audit trail. **Caveat**: This is a third-party community project (not the official ERPClaw core), and its maturity, maintenance status, and jurisdictional coverage are unverified.
-
-
-
-- **[Apache Fineract CN Payroll](https://github.com/apache/fineract-cn-payroll)**  
-
-  Apache Fineract's payroll deductions management microservice includes infrastructure for deduction processing, but is not a standalone garnishment product. The related repository shows limited activity (last updated ~1 year ago) and minimal stars (9) . Not recommended as a primary solution.
+  AI-native ERP HR/payroll module (hosted on ClawHub) with explicit garnishment actions: `add-garnishment`, `update-garnishment`, `list-garnishments`, and `get-garnishment` supporting garnishment types, amounts/percentages, order numbers, creditor names, and date ranges with local SQLite storage. **Caveat**: This is a third-party community project (not the official ERPClaw core), and its maturity, maintenance status, and jurisdictional coverage are unverified.
 
 
 
@@ -144,7 +112,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -162,7 +130,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -180,7 +148,19 @@ Star the repo if you find it useful!
 
 ---
 
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Wage-Garnishment-Services&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Wage-Garnishment-Services&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Wage-Garnishment-Services**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your payroll, HR, and compliance network
+- ☕ **Buying me a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
 
 **Made for payroll administrators, HR operations teams, and finance leaders evaluating garnishment processing options.**  
 
